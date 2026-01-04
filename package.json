@@ -1,0 +1,29 @@
+{
+  "name": "aio-serverstorage",
+  "version": "1.0.0",
+  "description": "server storage mudule",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohammadFeiz/aio-serverStorage.git"
+  },
+  "types":"index.d.ts",
+  "dependencies": {
+    "aio-apis": "latest"
+  },
+  "keywords": [
+    "aio-serverStorage",
+    "server",
+    "storage",
+    "module"
+  ],
+  "author": "mohammad sharif feiz feiz.ms@gmail.com",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mohammadFeiz/aio-serverStorage/issues"
+  },
+  "homepage": "https://github.com/mohammadFeiz/aio-serverStorage#readme"
+}
